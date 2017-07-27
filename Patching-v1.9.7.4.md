@@ -20,7 +20,7 @@ For more information on updating this repository, please refer to this [wiki pag
 Differences between this repository and the original Torbutton can easily be seen by comparing their source codes. (Please compare the same version, e.g., `git diff 1.9.7.4 1.9.7.4-jondo`.)  
 
 ## Most of those differences are just brand-related strings.  
-These strings can be changed automatically.
+These strings can be changed automatically (for English only).
 ```bash
  git grep -l 'About Torbutton' | xargs sed -i 's/About Torbutton/About JonDo addon/g'
  git grep -l 'About Tor Browser' | xargs sed -i 's/About Tor Browser/About JonDoBrowser/g'
@@ -32,14 +32,11 @@ These strings can be changed automatically.
  git grep -l 'Firefox and the Firefox logos are trademarks of the Mozilla Foundation.' | xargs sed -i 's/Firefox and the  Firefox logos are trademarks of the Mozilla Foundation./JonDoBrowser and the JonDoBrowser logos are trademarks of JonDos GmbH, Germany./g'
  git grep -l 'Tor-Projekt' | xargs sed -i 's/Tor-Projekt/JonDos GmbH/g'
 ```
+For German versions, it should be changed manually.
 
-## Some strings and images should be cloned from [jondobrowser-jondobutton](https://github.com/jondos/jondobrowser-jondobutton/) project.
+## Some images should be cloned from [jondobrowser-jondobutton](https://github.com/jondos/jondobrowser-jondobutton/) project.
 Clone jondobrowser-jondobutton project to your local storage.
-Follow these steps to complete patching.
+Type the following line to complete patching.
 ```bash
-cp path/to/jondobrowser-jondobutton/src/chrome/locale/en/about* ./src/chrome/locale/en/
-cp path/to/jondobrowser-jondobutton/src/chrome/locale/de/about* ./src/chrome/locale/de/
-cp path/to/jondobrowser-jondobutton/src/chrome/locale/en/brand* ./src/chrome/locale/en/
-cp path/to/jondobrowser-jondobutton/src/chrome/locale/de/brand* ./src/chrome/locale/de/
 cp path/to/jondobrowser-jondobutton/src/chrome/skin/* ./src/chrome/skin/
 ```
