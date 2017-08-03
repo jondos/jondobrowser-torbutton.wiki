@@ -7,17 +7,16 @@ git checkout -b 1.9.7.4-branch 1.9.7.4
 ...
 git commit -m "patched some stuff"
 # tag and sign the last commit
-git tag -a "1.9.7.4-jondo" [last commit hash]
 git config --local user.signingkey [gpgkey hash]
-git tag -s "1.9.7.4-jondo" -m "patched some stuff"
+git tag -s "1.9.7.4jondo1" -f
 # push to remote
 git push origin 1.9.7.4-branch
-git push --tags
+git push --tags -f
 ```
 For more information on updating this repository, please refer to this [wiki page](https://github.com/jondos/jondobrowser-build/wiki/How-to-tag-and-sign-a-commit).  
 
 # 2. Patching
-Differences between this repository and the original Torbutton can easily be seen by comparing their source codes. (Please compare the same version, e.g., `git diff 1.9.7.4 1.9.7.4-jondo`.)  
+Differences between this repository and the original Torbutton can easily be seen by comparing their source codes. (Please compare the same version, e.g., `git diff 1.9.7.4 1.9.7.4jondo1`.)  
 
 ## Most of those differences are just brand-related strings.  
 These strings can be changed automatically (for English only).
